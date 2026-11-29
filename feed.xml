@@ -5,10 +5,17 @@
     <link>https://mahsumaktas.github.io/oracle_arastirma/</link>
     <description>Günlük AI ve teknoloji araştırma raporu</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 22:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:57:42 +0000</lastBuildDate>
     <atom:link href="https://mahsumaktas.github.io/oracle_arastirma/feed.xml" rel="self" type="application/rss+xml"/>
     <generator>oracle_arastirma/scripts/build_site.py</generator>
 
+    <item>
+      <title>Yapay Zekada Bugun — 2026-11-30</title>
+      <link>https://mahsumaktas.github.io/oracle_arastirma/reports/2026-11-30.html</link>
+      <guid isPermaLink="true">https://mahsumaktas.github.io/oracle_arastirma/reports/2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 +0000</pubDate>
+      <description>Yapay zekâyla uygulama geliştirenler için hizmetin devamlılığı ve model uyumluluğu, gösterişli örnekler kadar önemli. Bugünün seçkisinde bir kapanış haberi, yerel model desteği, insan kontrolüyle ilerleyen iki araştır...</description>
+    </item>
     <item>
       <title>Yapay Zekada Bu Hafta — 2026-11-29</title>
       <link>https://mahsumaktas.github.io/oracle_arastirma/reports/2026-11-29.html</link>
