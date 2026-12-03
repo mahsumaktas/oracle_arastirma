@@ -1,17 +1,17 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-02T22:46:33.194574+00:00",
+  "generated_at": "2026-12-03T21:44:36.616522+00:00",
   "latest": {
-    "title": "Yapay Zekada Bugun — 2026-12-03",
-    "date": "2026-12-03",
-    "url": "https://mahsumaktas.github.io/oracle_arastirma/reports/2026-12-03.html",
-    "filename": "2026-12-03.html",
+    "title": "Yapay Zekada Bugun — 2026-12-04",
+    "date": "2026-12-04",
+    "url": "https://mahsumaktas.github.io/oracle_arastirma/reports/2026-12-04.html",
+    "filename": "2026-12-04.html",
     "alternates": {
-      "tr": "https://mahsumaktas.github.io/oracle_arastirma/reports/2026-12-03.html",
-      "en": "https://mahsumaktas.github.io/oracle_arastirma/en/reports/2026-12-03.html",
-      "es": "https://mahsumaktas.github.io/oracle_arastirma/es/reports/2026-12-03.html"
+      "tr": "https://mahsumaktas.github.io/oracle_arastirma/reports/2026-12-04.html",
+      "en": "https://mahsumaktas.github.io/oracle_arastirma/en/reports/2026-12-04.html",
+      "es": "https://mahsumaktas.github.io/oracle_arastirma/es/reports/2026-12-04.html"
     }
   },
-  "total_reports": 166,
+  "total_reports": 167,
   "feed_url": "https://mahsumaktas.github.io/oracle_arastirma/feed.xml"
 }
